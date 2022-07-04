@@ -1,1 +1,3 @@
-TODO
++ Console
++ Ryujinx
++ Yuzu
