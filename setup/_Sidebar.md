@@ -1,1 +1,1 @@
-/home/somebody/SuperMarioOdysseyOnline.wiki/_Sidebar.md
+_Sidebar.md
