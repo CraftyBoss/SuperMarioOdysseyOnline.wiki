@@ -1,6 +1,6 @@
 [Home](home)
 
-- [Setup](setup/main.md)
-    * [Console](setup/console.md)
-    * [Ryujinx](setup/ryujinx.md)
-    * [yuzu](setup/yuzu.md)
+- [Setup](setup/Setup.md)
+    * [Console](setup/Setup-Console.md)
+    * [Ryujinx](setup/Setup-Ryujinx.md)
+    * [yuzu](setup/Setup-yuzu.md)
